@@ -6,7 +6,7 @@
 
 `Python` `pandas` `scikit-learn` `statsmodels` `imbalanced-learn` `seaborn`
 
-*Graduate course project for DSS 740 at Saint Joseph's University. The logistic regression section is by Chris Napoli.*
+*Graduate team project for DSS 740 at Saint Joseph's University. This repo contains only my part of the work: the data cleaning and the logistic regression model. My teammates' models are not included.*
 
 ## Results
 
